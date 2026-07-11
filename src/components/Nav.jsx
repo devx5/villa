@@ -1,7 +1,11 @@
 import React from 'react'
 import {NavLink , Link } from 'react-router'
-
+import { useState } from 'react'
 function Nav() {
+  const [active, setActive] = useState(false);
+  const handleClick = () => {
+    setActive(!active);
+  };
   return (
     <div>
       <>
@@ -17,10 +21,15 @@ function Nav() {
             </NavLink>
             {/* ***** Logo End ***** */}
             {/* ***** Menu Start ***** */}
-            <ul className="nav">
+          <ul className={"nav ${active ? 'active' : ''}"} style={{ display: active ? 'block' : 'none' }}>
               <li>
                 <NavLink to="/" >
                   Home
+                </NavLink>
+              </li>
+              <li>
+                <NavLink to="/products" >
+                  proudcts
                 </NavLink>
               </li>
               <li>
@@ -38,14 +47,16 @@ function Nav() {
                 </a>
               </li>
             </ul>
-            <a className="menu-trigger">
+            <a className="menu-trigger ${active ? 'active' : ''}" onClick={handleClick}>
               <span>Menu</span>
             </a>
             {/* ***** Menu End ***** */}
+ 
           </nav>
         </div>
       </div>
     </div>
+    
   </header>
   {/* ***** Header Area End ***** */}
 </>

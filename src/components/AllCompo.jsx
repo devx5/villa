@@ -10,7 +10,7 @@ function AllCompo() {
   
       <SubNav />
       <Nav />
-
+<Footer/>
      
     </div>
   )

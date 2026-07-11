@@ -1,8 +1,8 @@
 // import { useContext } from 'react';
 // import { AllData } from './Data/AllData';
 
-import AllCompo from "./componenets/AllCompo";
-import Footer from "./componenets/Footer";
+import AllCompo from "./components/AllCompo";
+import Footer from "./components/Footer";
 import Paner from "./Home/Paner";
 import Featured from "./Home/Featured";
 import VideoSection from "./Home/VideoSection";

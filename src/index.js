@@ -7,6 +7,8 @@ import ScrollToTop from 'react-scroll-to-top';
 import AllPropirtes from './Propirts/AllPropirtes';
 import AllDetails from './Details/AllDetails';
 import AllContact from './contact/AllContact';
+import { CartProvider } from 'react-use-cart';
+import AllProducts from './products/AllProducts';
 
 let router = createBrowserRouter([
   {
@@ -25,13 +27,18 @@ let router = createBrowserRouter([
     path: "contact",
     element:<AllContact />,
   },
+  {
+    path: "products",
+    element:<AllProducts />,
+  },
 ]);
 
 ReactDOM.createRoot(document.getElementById("root")).render(
   <AllData>
     <ScrollToTop smooth/>
+    <CartProvider>
   <RouterProvider router={router} />
-  
+  </CartProvider>
   </AllData>
 );
 

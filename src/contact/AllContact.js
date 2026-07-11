@@ -1,6 +1,6 @@
 import React from 'react'
-import AllCompo from '../componenets/AllCompo'
-import Footer from '../componenets/Footer'
+import AllCompo from '../components/AllCompo'
+import Footer from '../components/Footer'
 import HeaderContat from './HeaderContat'
 import ContactPage from './ContactPage'
 

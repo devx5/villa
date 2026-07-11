@@ -1,6 +1,6 @@
 import React from 'react'
-import AllCompo from '../componenets/AllCompo'
-import Footer from '../componenets/Footer'
+import AllCompo from '../components/AllCompo'
+import Footer from '../components/Footer'
 import HeaderProp from './HeaderProp'
 import PropSection from './PropSection'
 
